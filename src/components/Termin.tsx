@@ -113,6 +113,12 @@ export default function Termin() {
             </div>
 
             <div className="mt-6 border-t border-creme/12 pt-6">
+              <p className="text-[11px] font-semibold tracking-[0.3em] text-rose uppercase">Standort</p>
+              <p className="mt-3 text-sm leading-relaxed text-creme/80">Poskahalda 3<br />9495 Triesen &middot; Liechtenstein</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Poskahalda+3+9495+Triesen" target="_blank" rel="noopener" className="mt-2 inline-block text-sm text-rose hover:text-creme">Auf der Karte ansehen &rarr;</a>
+            </div>
+
+            <div className="mt-6 border-t border-creme/12 pt-6">
               <p className="text-[11px] font-semibold tracking-[0.3em] text-rose uppercase">Preise in CHF</p>
               <dl className="mt-3 grid gap-1.5 text-sm">
                 {preise.map(([was, preis]) => (

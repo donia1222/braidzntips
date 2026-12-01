@@ -1,11 +1,14 @@
 import PortalWorld from '../components/PortalWorld';
-import Leistungen from '../components/Leistungen';
-import Farbstudio from '../components/Farbstudio';
+import Intro from '../components/Intro';
+import Kapitel from '../components/Kapitel';
+import Naegel from '../components/Naegel';
+import Band from '../components/Band';
+import UeberJoana from '../components/UeberJoana';
 import Termin from '../components/Termin';
 import Fuss from '../components/Fuss';
+import { damen, herren } from '../data/inhalt';
 
-// Cada parte con su propio efecto: recorrido por aberturas (espejito, ventana, uña) · abanico de tarjetas ·
-// probador de esmaltes · trenza que se trenza con el scroll · brillo de esmalte sobre el nombre.
+// Portal (el aro del espejo) intacto. El resto del cuerpo es propio de Joana: intro, pelo damen/herren, uñas, quién soy.
 export function Seite({ version = 'b' }: { version?: 'a' | 'b' }) {
   return (
     <>
@@ -20,8 +23,12 @@ export function Seite({ version = 'b' }: { version?: 'a' | 'b' }) {
       </header>
       <main>
         <PortalWorld version={version} />
-        <Leistungen />
-        <Farbstudio />
+        <Intro />
+        <Kapitel data={damen} />
+        <Kapitel data={herren} invert dunkel />
+        <Naegel />
+        <Band />
+        <UeberJoana />
         <Termin />
       </main>
       <Fuss />

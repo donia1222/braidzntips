@@ -81,7 +81,7 @@ export default function Fuss() {
             <svg viewBox="0 0 20 40" className="h-6 w-3 text-rose" aria-hidden="true">
               <path d="M3 2C17 10 3 18 17 26S3 34 10 38M17 2C3 10 17 18 3 26S17 34 10 38" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
             </svg>
-            Braids · Nails · Extensions · Liechtenstein
+            <span>Braids &middot; Nails &middot; Extensions &middot; <span className="whitespace-nowrap">Poskahalda 3, 9495 Triesen</span> &middot; Liechtenstein</span>
           </p>
           <nav className="flex gap-6" aria-label="Fusszeile">
             <a href="#leistungen" className="hover:text-creme">
