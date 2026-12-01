@@ -6,8 +6,8 @@ export default function UeberJoana() {
     <section id="ueber" className="bg-creme text-kakao">
       <div className="mx-auto max-w-6xl px-6 py-24 md:py-32">
         <div className="grid items-center gap-10 md:grid-cols-[0.85fr_1.15fr] md:gap-16">
-          <div data-reveal>
-            <div className="relative overflow-hidden rounded-[2.5rem] shadow-[0_40px_80px_-40px_rgb(36_21_15/0.6)]">
+          <div>
+            <div data-reveal className="velo-reveal relative overflow-hidden rounded-[2.5rem] shadow-[0_40px_80px_-40px_rgb(36_21_15/0.6)]">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={ueber.foto} alt={`${ueber.name}, Braidz'n Tips`} loading="lazy" decoding="async" className="aspect-[4/5] w-full object-cover" />
             </div>

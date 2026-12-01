@@ -29,8 +29,8 @@ export default function Fuss() {
               <a href="https://wa.me/41787001755" target="_blank" rel="noopener" className="btn btn-rose">
                 WhatsApp
               </a>
-              <a href="https://instagram.com/braidzntips" target="_blank" rel="noopener" className="btn btn-glas">
-                @braidzntips
+              <a href="https://www.facebook.com/share/1CPj7kUiJ4/" target="_blank" rel="noopener" className="btn btn-glas">
+                Facebook
               </a>
             </div>
             <div className="flex flex-col gap-2.5 text-sm sm:flex-row sm:gap-7">
@@ -113,7 +113,11 @@ export default function Fuss() {
               Nach oben
             </a>
           </nav>
-          <p>© 2026 braidzntips.li · Website von Lweb</p>
+          <p className="flex flex-wrap items-center gap-x-4 gap-y-1">
+            <a href="/impressum" className="hover:text-creme">Impressum</a>
+            <a href="/datenschutz" className="hover:text-creme">Datenschutz</a>
+            <span>© 2026 braidzntips.li · Website von Lweb</span>
+          </p>
         </div>
       </div>
     </footer>

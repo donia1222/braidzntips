@@ -76,11 +76,11 @@ for (const [nombre, [[W, H], forma]] of Object.entries(imagenes)) {
 // así se ve al cargar la página, antes que nada más. Mismos valores que el primer tramo de src/data/escenas.ts
 // (portal, tamaño del cristal, llegada y zoom); `llena` es el aumento con el que el recorrido rellena el cristal.
 {
-  const p = { x: 0.4939, y: 0.3093 };
-  const q = { x: 0.56, y: 0.45 };
+  const p = { x: 0.46, y: 0.333 };
+  const q = { x: 0.55, y: 0.42 };
   const K = 5;
-  const fw = 0.1833;
-  const fh = 0.33;
+  const fw = 0.229;
+  const fh = 0.407;
   const llena = 1.06 * Math.max(1, (fh * K) / (2 * Math.min(q.y, 1 - q.y)), (fw * K) / (2 * Math.min(q.x, 1 - q.x)));
   const ki = llena / K;
   const [W, H] = HERO;

@@ -9,8 +9,8 @@
   --color-kakao: #24150f;
   --color-mokka: #8a5a48;
   --color-creme: #f8efe8;
-  --color-blush: #f2ddd6;
-  --color-rose: #e7a9a0;
+  --color-blush: #f1e6d7;
+  --color-rose: #e67a5f;
   --color-gold: #d8b27c;
   --ease-fluid: cubic-bezier(0.32, 0.72, 0, 1);
 }
@@ -349,4 +349,35 @@
   .js .stop-body > * {
     transform: none;
   }
+}
+
+/* Loader de primera visita (su foto + anillo girando + marca) */
+@keyframes ldr-bar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes ldr-pop { 0% { opacity: 0; transform: scale(0.8); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes ldr-rise { 0% { opacity: 0; transform: translateY(14px); } 100% { opacity: 1; transform: translateY(0); } }
+@keyframes ldr-spin { to { transform: rotate(360deg); } }
+.ldr-foto { animation: ldr-pop 0.9s var(--ease-fluid, ease) both; }
+.ldr-ring { animation: ldr-spin 3.2s linear infinite; }
+.ldr-wort { animation: ldr-rise 0.9s 0.2s var(--ease-fluid, ease) both; }
+.ldr-bar > span { transform-origin: left; animation: ldr-bar 1.7s ease-out forwards; }
+@media (prefers-reduced-motion: reduce) {
+  .ldr-foto, .ldr-ring, .ldr-wort, .ldr-bar > span { animation: none; }
+  .ldr-bar > span { transform: scaleX(1); }
+}
+
+/* Velo que se retira al revelar la imagen (bloques interactivos, como el héroe) */
+.velo-reveal { position: relative; }
+.js [data-reveal].velo-reveal { opacity: 1; transform: none; }
+.velo-reveal::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  background: var(--color-creme);
+  transition: transform 1.1s var(--ease-fluid);
+  pointer-events: none;
+}
+.velo-reveal.is-in::after { transform: translateY(-101%); }
+@media (prefers-reduced-motion: reduce) {
+  .velo-reveal::after { display: none; }
 }

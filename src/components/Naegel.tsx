@@ -22,9 +22,9 @@ export default function Naegel() {
           </div>
         </div>
 
-        <div data-reveal className="mt-12 grid grid-cols-2 gap-3 md:mt-16 md:grid-cols-4 md:gap-5">
+        <div className="mt-12 grid grid-cols-2 gap-3 md:mt-16 md:grid-cols-4 md:gap-5">
           {naegel.fotos.map((f) => (
-            <figure key={f.src} className="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-creme shadow-[0_22px_48px_-30px_rgb(36_21_15/0.55)] ring-1 ring-kakao/5">
+            <figure key={f.src} data-reveal className="velo-reveal group relative aspect-[4/5] overflow-hidden rounded-2xl bg-creme shadow-[0_22px_48px_-30px_rgb(36_21_15/0.55)] ring-1 ring-kakao/5">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={f.src} alt={f.alt} loading="lazy" decoding="async" className="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.07]" />
               <div className="pointer-events-none absolute inset-0 bg-linear-to-t from-rose/25 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />

@@ -21,9 +21,9 @@ export default function Kapitel({ data, invert = false, dunkel = false }: { data
     <section id={data.id} className={`relative overflow-hidden ${bg}`}>
       <div className="mx-auto max-w-6xl px-6 py-24 md:py-32">
         <div className="grid items-center gap-10 md:grid-cols-2 md:gap-16">
-          {/* Foto principal */}
-          <div data-reveal className={invert ? 'md:order-2' : ''}>
-            <div className="relative overflow-hidden rounded-[2.5rem] shadow-[0_40px_80px_-40px_rgb(36_21_15/0.6)]">
+          {/* Foto principal con velo que se retira al revelar */}
+          <div className={invert ? 'md:order-2' : ''}>
+            <div data-reveal className="velo-reveal relative overflow-hidden rounded-[2.5rem] shadow-[0_40px_80px_-40px_rgb(36_21_15/0.6)]">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={data.feature} alt={data.featureAlt} loading="lazy" decoding="async" className="aspect-[4/5] w-full object-cover" />
             </div>

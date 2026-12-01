@@ -98,6 +98,10 @@ export default function Termin() {
                 <Icono d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z M17.5 6.5h.01" />
                 @braidzntips
               </a>
+              <a href="https://www.facebook.com/share/1CPj7kUiJ4/" target="_blank" rel="noopener" className="btn btn-glas justify-center">
+                <Icono d="M15.5 3.5H13a3.5 3.5 0 0 0-3.5 3.5v2.5H7v3h2.5v8h3v-8h2.3l.7-3h-3V7.5a1 1 0 0 1 1-1h2z" />
+                Facebook
+              </a>
             </div>
 
             <div className="mt-5 grid gap-2.5 text-sm">

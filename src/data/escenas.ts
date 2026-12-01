@@ -75,41 +75,37 @@ export const recorridos: Record<'a' | 'b', Recorrido> = {
       { portal: { x: 0.4961, y: 0.405 }, llegada: { x: 0.49, y: 0.56 }, zoom: 3.2, forma: 'mandel', w: 0.159, h: 0.66 },
     ],
   },
-  // Espejito con la chica reflejada → la chica → su uña, que gira hasta quedar hacia arriba → el estudio.
+  // 01/12/2026, imágenes reales de Joana: espejo (chica reflejada) → la chica con trenzas → el macro de uñas (final).
   b: {
     escenas: [
       spiegel,
       look('look'),
-      { id: 'detail', src: '/escenas/hero/3-nagel.webp', alt: 'Makroaufnahme eines langen Mandelnagels in Perlmutt-Chrome', lugar: 'Das Detail' },
-      studio('studio', 'Das Studio'),
+      { id: 'detail', src: '/escenas/hero/3-nagel.webp', alt: 'Makroaufnahme langer Nägel mit buntem, tropischem Nail Art', lugar: 'Die Nägel' },
     ],
     tramos: [
-      // En el cristal del espejito se ve la chica, desenfocada como un reflejo; al acercarse se enfoca.
+      // En el cristal del espejo se ve la chica, desenfocada como un reflejo; al acercarse se enfoca.
       {
-        portal: { x: 0.4939, y: 0.3093 },
-        llegada: { x: 0.56, y: 0.45 },
+        portal: { x: 0.46, y: 0.333 },
+        llegada: { x: 0.55, y: 0.42 },
         zoom: 5,
         forma: 'kreis',
-        w: 0.1833,
-        h: 0.33,
+        w: 0.229,
+        h: 0.407,
         unscharf: '/escenas/hero/4-glanz-unscharf.webp',
-        // Visible desde el principio (también va pintado en la imagen del espejito, ver scripts/escenas.mjs).
+        // Visible desde el principio (también va pintado en la imagen del espejo, ver scripts/escenas.mjs).
         fundido: [-1, 0],
       },
-      // Por la uña del dedo corazón, que apunta hacia abajo y a la derecha: dentro aparece la uña macro girada igual y,
-      // mientras la cámara entra, da la vuelta hasta quedar con la punta hacia arriba.
+      // Por una de sus uñas (mano en la barbilla) se entra al macro de uñas.
       {
-        portal: { x: 0.5612, y: 0.6206 },
-        llegada: { x: 0.4961, y: 0.405 },
-        zoom: 11,
+        portal: { x: 0.64, y: 0.46 },
+        llegada: { x: 0.5, y: 0.45 },
+        zoom: 8,
         forma: 'mandel',
-        w: 0.0165,
-        h: 0.072,
-        giro: 2.482,
-        giroLlegada: 2.482,
+        w: 0.03,
+        h: 0.12,
+        giro: 0.3,
+        giroLlegada: 0.3,
       },
-      // Por la uña macro al estudio.
-      { portal: { x: 0.4961, y: 0.405 }, llegada: { x: 0.5, y: 0.42 }, zoom: 3.2, forma: 'mandel', w: 0.159, h: 0.66 },
     ],
   },
 };
