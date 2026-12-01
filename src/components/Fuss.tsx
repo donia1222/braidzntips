@@ -24,13 +24,29 @@ export default function Fuss() {
           <h2 className="text-4xl leading-[0.95] md:text-6xl">
             Bereit für deinen <em>neuen Look?</em>
           </h2>
-          <div className="flex flex-wrap gap-3">
-            <a href="#termin" className="btn btn-rose">
-              Termin anfragen
-            </a>
-            <a href="#termin" className="btn btn-glas">
-              @braidzntips
-            </a>
+          <div className="flex flex-col items-start gap-5 md:items-end">
+            <div className="flex flex-wrap gap-3">
+              <a href="https://wa.me/41787001755" target="_blank" rel="noopener" className="btn btn-rose">
+                WhatsApp
+              </a>
+              <a href="https://instagram.com/braidzntips" target="_blank" rel="noopener" className="btn btn-glas">
+                @braidzntips
+              </a>
+            </div>
+            <div className="flex flex-col gap-2.5 text-sm sm:flex-row sm:gap-7">
+              <a href="tel:+41787001755" className="inline-flex items-center gap-2.5 font-semibold whitespace-nowrap text-creme/85 hover:text-rose">
+                <svg viewBox="0 0 24 24" className="size-4.5 shrink-0 text-rose" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M6.5 3h3l1.4 4.6-2 1.4a12 12 0 0 0 6 6l1.4-2 4.6 1.4V20a2 2 0 0 1-2 2A16 16 0 0 1 4.5 6a2 2 0 0 1 2-3Z" />
+                </svg>
+                +41 78 700 17 55
+              </a>
+              <a href="mailto:info@braidzntips.li" className="inline-flex items-center gap-2.5 font-semibold whitespace-nowrap text-creme/85 hover:text-rose">
+                <svg viewBox="0 0 24 24" className="size-4.5 shrink-0 text-rose" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M3.5 6.5h17v11h-17z M4 7.5l8 5.5 8-5.5" />
+                </svg>
+                info@braidzntips.li
+              </a>
+            </div>
           </div>
         </div>
 
@@ -83,9 +99,12 @@ export default function Fuss() {
             </svg>
             <span>Braids &middot; Nails &middot; Extensions &middot; <span className="whitespace-nowrap">Poskahalda 3, 9495 Triesen</span> &middot; Liechtenstein</span>
           </p>
-          <nav className="flex gap-6" aria-label="Fusszeile">
-            <a href="#leistungen" className="hover:text-creme">
-              Leistungen
+          <nav className="flex flex-wrap gap-x-6 gap-y-2" aria-label="Fusszeile">
+            <a href="#damen" className="hover:text-creme">
+              Haare
+            </a>
+            <a href="#naegel" className="hover:text-creme">
+              Nägel
             </a>
             <a href="#termin" className="hover:text-creme">
               Termin

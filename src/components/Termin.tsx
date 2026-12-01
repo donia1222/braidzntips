@@ -90,13 +90,24 @@ export default function Termin() {
             <p className="font-display text-3xl italic">Termin anfragen</p>
             <p className="mt-2 text-sm text-creme/65">Antwort meist am selben Tag.</p>
             <div className="mt-6 grid gap-3">
-              <a href="#termin" className="btn btn-rose justify-center" data-magnet>
+              <a href="https://wa.me/41787001755" target="_blank" rel="noopener" className="btn btn-rose justify-center" data-magnet>
                 <Icono d="M3 21l1.7-4.6A8.5 8.5 0 1 1 8 19.6L3 21Z M9 9.5c0 3 2.5 5.5 5.5 5.5" />
                 WhatsApp schreiben
               </a>
-              <a href="#termin" className="btn btn-glas justify-center">
+              <a href="https://instagram.com/braidzntips" target="_blank" rel="noopener" className="btn btn-glas justify-center">
                 <Icono d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z M17.5 6.5h.01" />
                 @braidzntips
+              </a>
+            </div>
+
+            <div className="mt-5 grid gap-2.5 text-sm">
+              <a href="tel:+41787001755" className="inline-flex items-center gap-2.5 text-creme/85 hover:text-creme">
+                <span className="text-rose"><Icono d="M6.5 3h3l1.4 4.6-2 1.4a12 12 0 0 0 6 6l1.4-2 4.6 1.4V20a2 2 0 0 1-2 2A16 16 0 0 1 4.5 6a2 2 0 0 1 2-3Z" /></span>
+                +41 78 700 17 55
+              </a>
+              <a href="mailto:info@braidzntips.li" className="inline-flex items-center gap-2.5 text-creme/85 hover:text-creme">
+                <span className="text-rose"><Icono d="M3.5 6.5h17v11h-17z M4 7.5l8 5.5 8-5.5" /></span>
+                info@braidzntips.li
               </a>
             </div>
 
