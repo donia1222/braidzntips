@@ -64,6 +64,9 @@ export default function Menue({ items, andere }: { items: [string, string][]; an
           offen ? 'visible opacity-100' : 'pointer-events-none invisible opacity-0'
         }`}
       >
+        {/* Franja fija arriba: al hacer scroll dentro del menú, el texto se funde antes de pasar bajo la marca y la ✕. */}
+        <div aria-hidden="true" className="pointer-events-none sticky top-0 z-[5] -mb-28 h-28 bg-linear-to-b from-kakao via-kakao/85 to-transparent md:h-32" />
+
         {/* Brillo cálido, dentro de una capa que lo recorta: si sobresale, el panel se podía arrastrar de lado. */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
           <div className="absolute -top-32 -right-24 h-[34rem] w-[34rem] rounded-full bg-[radial-gradient(closest-side,rgb(230_122_95/0.22),transparent)]" />
@@ -86,25 +89,12 @@ export default function Menue({ items, andere }: { items: [string, string][]; an
             </ol>
           </nav>
 
-          {/* Termin y cambio de página */}
+          {/* Cambio de página arriba, Termin abajo */}
           <div className="flex flex-col gap-5">
-            <div style={paso(items.length)} className={`rounded-[2rem] bg-creme/[0.06] p-6 ring-1 ring-creme/12 transition-all duration-700 ease-out md:p-7 ${entra}`}>
-              <p className="font-display text-3xl italic">Termin anfragen</p>
-              <p className="mt-1.5 text-sm text-creme/65">Schreib uns – Antwort meist am selben Tag.</p>
-              <div className="mt-5 flex flex-wrap gap-3">
-                <a href="#termin" onClick={zu} tabIndex={offen ? 0 : -1} className="btn btn-rose">
-                  Termin anfragen
-                </a>
-                <a href="https://wa.me/41787001755" target="_blank" rel="noopener" tabIndex={offen ? 0 : -1} className="btn btn-glas">
-                  WhatsApp
-                </a>
-              </div>
-            </div>
-
             <a
               href={andere.href}
               tabIndex={offen ? 0 : -1}
-              style={paso(items.length + 1)}
+              style={paso(items.length)}
               className={`group flex items-center gap-4 rounded-[2rem] bg-creme/[0.06] p-3 pr-6 ring-1 ring-creme/12 transition-all duration-700 ease-out hover:bg-creme/[0.1] ${entra}`}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -118,6 +108,19 @@ export default function Menue({ items, andere }: { items: [string, string][]; an
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg>
             </a>
+
+            <div style={paso(items.length + 1)} className={`rounded-[2rem] bg-creme/[0.06] p-6 ring-1 ring-creme/12 transition-all duration-700 ease-out md:p-7 ${entra}`}>
+              <p className="font-display text-3xl italic">Termin anfragen</p>
+              <p className="mt-1.5 text-sm text-creme/65">Schreib uns – Antwort meist am selben Tag.</p>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <a href="#termin" onClick={zu} tabIndex={offen ? 0 : -1} className="btn btn-rose">
+                  Termin anfragen
+                </a>
+                <a href="https://wa.me/41787001755" target="_blank" rel="noopener" tabIndex={offen ? 0 : -1} className="btn btn-glas">
+                  WhatsApp
+                </a>
+              </div>
+            </div>
 
             <p style={paso(items.length + 2)} className={`px-2 text-xs text-creme/50 transition-all duration-700 ease-out ${entra}`}>
               Poskahalda 3 · 9495 Triesen ·{' '}
