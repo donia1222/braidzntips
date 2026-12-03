@@ -60,15 +60,14 @@ export default function Menue({ items, andere }: { items: [string, string][]; an
         id="menue"
         data-lenis-prevent
         aria-hidden={!offen}
-        className={`pointer-events-auto fixed inset-0 z-10 overflow-y-auto overscroll-contain bg-kakao/95 text-creme backdrop-blur-xl transition-[opacity,visibility] duration-500 ease-out ${
+        className={`pointer-events-auto fixed inset-0 z-10 touch-pan-y overflow-x-hidden overflow-y-auto overscroll-contain bg-kakao/95 text-creme backdrop-blur-xl transition-[opacity,visibility] duration-500 ease-out ${
           offen ? 'visible opacity-100' : 'pointer-events-none invisible opacity-0'
         }`}
       >
-        {/* Brillo cálido */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-32 right-[-10%] h-[34rem] w-[34rem] rounded-full bg-[radial-gradient(closest-side,rgb(230_122_95/0.22),transparent)]"
-        />
+        {/* Brillo cálido, dentro de una capa que lo recorta: si sobresale, el panel se podía arrastrar de lado. */}
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+          <div className="absolute -top-32 -right-24 h-[34rem] w-[34rem] rounded-full bg-[radial-gradient(closest-side,rgb(230_122_95/0.22),transparent)]" />
+        </div>
 
         <div className="relative mx-auto grid min-h-full max-w-6xl gap-12 px-6 pt-28 pb-10 md:grid-cols-[1.25fr_1fr] md:items-center md:gap-16 md:px-10 md:pt-32">
           {/* Secciones */}
