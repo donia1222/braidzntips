@@ -27,21 +27,14 @@ const zeiten = [
   ['So & Mo', 'nach Vereinbarung'],
 ];
 
-const preise = [
-  ['Gel-Nägel, neues Set', 'ab 75'],
-  ['Auffüllen', 'ab 55'],
-  ['Knotless Braids', 'ab 160'],
-  ['Cornrows', 'ab 60'],
-  ['Extensions', 'ab 280'],
-];
-
 const Icono = ({ d }: { d: string }) => (
   <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
     <path d={d} />
   </svg>
 );
 
-export default function Termin() {
+// `preise`: resumen corto de la página (Damen o Herren); la lista completa está en la sección #preise.
+export default function Termin({ preise }: { preise: [string, string][] }) {
   return (
     <section id="termin" data-termin aria-labelledby="termin-titel" className="relative bg-kakao px-6 py-28 text-creme md:px-16 md:py-40">
       <div className="mx-auto grid max-w-6xl gap-16 md:grid-cols-[1.1fr_1fr] md:gap-20">
@@ -144,6 +137,7 @@ export default function Termin() {
                   </div>
                 ))}
               </dl>
+              <a href="#preise" className="mt-3 inline-block text-sm text-rose hover:text-creme">Alle Preise ansehen &rarr;</a>
             </div>
           </div>
         </aside>

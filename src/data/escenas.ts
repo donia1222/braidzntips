@@ -57,7 +57,31 @@ const look = (id: string): Escena => ({
   foco: 0.62,
 });
 
-export const recorridos: Record<'a' | 'b', Recorrido> = {
+// Héroe de Herren: 3 imágenes de Roberto (ChatGPT, 03/12/2026) en imagenes/hero/h*.png.
+// Recorrido: el espejo de mano (su reflejo) → él mirando a cámara → el macro de las trenzas (final).
+const hSpiegel: Escena = {
+  id: 'hstart',
+  src: '/escenas/hero/h1-portrait.webp',
+  alt: 'Junger Mann mit frischen Cornrows betrachtet sich in einem goldenen Handspiegel',
+  lugar: 'Der Spiegel',
+  foco: 0.52,
+};
+const hLook: Escena = {
+  id: 'hlook',
+  src: '/escenas/hero/h3-look.webp',
+  alt: 'Junger Mann mit fertigen Cornrows, selbstbewusster Blick, im warmen Licht des Studios',
+  lugar: 'Dein Look',
+  foco: 0.47,
+};
+const hLinien: Escena = {
+  id: 'hdetail',
+  src: '/escenas/hero/h2-detail.webp',
+  alt: 'Nahaufnahme von Cornrows: saubere, parallele Linien, Strähne für Strähne geflochten',
+  lugar: 'Die Linien',
+  foco: 0.5,
+};
+
+export const recorridos: Record<'a' | 'b' | 'h', Recorrido> = {
   // Espejito → estudio → uña → la clienta terminada.
   a: {
     escenas: [
@@ -105,6 +129,25 @@ export const recorridos: Record<'a' | 'b', Recorrido> = {
         h: 0.12,
         giro: 0.3,
         giroLlegada: 0.3,
+      },
+    ],
+  },
+  // Herren (medido sobre las imágenes reales el 03/12/2026).
+  h: {
+    escenas: [hSpiegel, hLook, hLinien],
+    tramos: [
+      // Por el cristal ovalado del espejo de mano: su reflejo se convierte en él mirando a cámara.
+      { portal: { x: 0.522, y: 0.31 }, llegada: { x: 0.53, y: 0.38 }, zoom: 5, forma: 'kreis', w: 0.215, h: 0.44 },
+      // Por una de las trenzas de la frente (almendra tumbada a lo largo de la trenza): dentro, el macro de las líneas.
+      {
+        portal: { x: 0.39, y: 0.125 },
+        llegada: { x: 0.5, y: 0.33 },
+        zoom: 8,
+        forma: 'mandel',
+        w: 0.03,
+        h: 0.12,
+        giro: 1.65,
+        giroLlegada: 0.2,
       },
     ],
   },

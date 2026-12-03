@@ -16,7 +16,8 @@ const onda = (() => {
   return `${d}L2000 400L0 400Z`;
 })();
 
-export default function Fuss() {
+// `nav`: enlaces del pie de cada página (Damen y Herren tienen secciones distintas).
+export default function Fuss({ nav }: { nav: [string, string][] }) {
   return (
     <footer data-fuss className="relative overflow-hidden bg-kakao px-6 pt-16 pb-8 text-creme md:px-16 md:pt-24">
       <div className="mx-auto max-w-6xl">
@@ -100,18 +101,11 @@ export default function Fuss() {
             <span>Braids &middot; Nails &middot; Extensions &middot; <span className="whitespace-nowrap">Poskahalda 3, 9495 Triesen</span> &middot; Liechtenstein</span>
           </p>
           <nav className="flex flex-wrap gap-x-6 gap-y-2" aria-label="Fusszeile">
-            <a href="#damen" className="hover:text-creme">
-              Haare
-            </a>
-            <a href="#naegel" className="hover:text-creme">
-              Nägel
-            </a>
-            <a href="#termin" className="hover:text-creme">
-              Termin
-            </a>
-            <a href="#start" className="hover:text-creme">
-              Nach oben
-            </a>
+            {nav.map(([text, href]) => (
+              <a key={href} href={href} className="hover:text-creme">
+                {text}
+              </a>
+            ))}
           </nav>
           <p className="flex flex-wrap items-center gap-x-4 gap-y-1">
             <a href="/impressum" className="hover:text-creme">Impressum</a>

@@ -15,6 +15,10 @@ const imagenes = {
   'hero/2-studio': [HERO, 'bogen'],
   'hero/3-nagel': [HERO, 'mandel'],
   'hero/4-glanz': [HERO, null],
+  // Héroe de Herren (3 imágenes propias). Marcador provisional con el portal al centro mientras faltan.
+  'hero/h1-portrait': [HERO, 'kreis'],
+  'hero/h2-detail': [HERO, 'bogen'],
+  'hero/h3-look': [HERO, null],
   'body/nails': [BODY, null],
   'body/braids': [BODY, null],
   'body/extensions': [BODY, null],

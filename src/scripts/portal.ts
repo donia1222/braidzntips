@@ -84,7 +84,8 @@ function trazar(c: CanvasRenderingContext2D, forma: Tramo['forma'], gx: number, 
 }
 
 export function initPortal(world: HTMLElement, reduceMotion: boolean) {
-  const { escenas, tramos } = recorridos[world.dataset.recorrido === 'b' ? 'b' : 'a'];
+  const key = (world.dataset.recorrido ?? 'b') as keyof typeof recorridos;
+  const { escenas, tramos } = recorridos[key] ?? recorridos.b;
   const stage = world.querySelector<HTMLElement>('[data-stage]');
   const canvas = stage?.querySelector<HTMLCanvasElement>('[data-portal]');
   const ctx = canvas?.getContext('2d', { alpha: false });

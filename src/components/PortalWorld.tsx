@@ -52,6 +52,40 @@ const textos: Record<string, { eyebrow: string; inhalt: ReactNode }> = {
       </>
     ),
   },
+  // Paradas del héroe de Herren.
+  hstart: {
+    eyebrow: 'Braids · Cornrows',
+    inhalt: (
+      <>
+        <h1 className={title}>
+          Klare Linien, <em>sauber</em> geflochten
+        </h1>
+        <p className={body}>Willkommen bei Braidz&apos;n Tips. Cornrows und Braids für Jungs und Männer. Scroll dich hinein.</p>
+      </>
+    ),
+  },
+  hdetail: {
+    eyebrow: 'Die Linien',
+    inhalt: (
+      <>
+        <h2 className={title}>
+          Präzision bis in jede <em>Strähne</em>
+        </h2>
+        <p className={body}>Feed-ins, Muster und Designs, Strähne für Strähne gesetzt.</p>
+      </>
+    ),
+  },
+  hlook: {
+    eyebrow: 'Dein Look',
+    inhalt: (
+      <>
+        <h2 className={title}>
+          Fertig für <em>deinen Auftritt</em>
+        </h2>
+        <p className={body}>Vom einfachen Zopf bis zum ganzen Design: dein Style, sauber gemacht.</p>
+      </>
+    ),
+  },
 };
 
 const botones = (
@@ -59,13 +93,13 @@ const botones = (
     <a href="#termin" className="btn btn-rose">
       Termin anfragen
     </a>
-    <a href="#leistungen" className="btn btn-glas">
+    <a href="#intro" className="btn btn-glas">
       Leistungen ansehen
     </a>
   </div>
 );
 
-export default function PortalWorld({ version = 'b' }: { version?: 'a' | 'b' }) {
+export default function PortalWorld({ version = 'b' }: { version?: 'a' | 'b' | 'h' }) {
   const { escenas } = recorridos[version];
   return (
     <section data-world data-recorrido={version} aria-label="Eine Reise ins Studio" className="relative">
