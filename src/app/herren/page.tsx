@@ -21,7 +21,14 @@ export default function HerrenSeite() {
   return (
     <>
       <Loader />
-      <Kopf otherHref="/damen" otherLabel="Für Sie" />
+      <Kopf
+        items={[
+          ['Galerie', '#herren'],
+          ['Über mich', '#ueber'],
+          ['Preise', '#preise'],
+        ]}
+        andere={{ href: '/damen', label: 'Für Sie', text: 'Braids, Nails & mehr', foto: '/fotos/damen/feature.webp' }}
+      />
       <main>
         <PortalWorld version="h" />
         <Intro

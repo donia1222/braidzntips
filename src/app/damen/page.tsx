@@ -22,7 +22,15 @@ export default function DamenSeite() {
   return (
     <>
       <Loader />
-      <Kopf otherHref="/herren" otherLabel="Für Ihn" />
+      <Kopf
+        items={[
+          ['Galerie', '#damen'],
+          ['Nägel', '#naegel'],
+          ['Über mich', '#ueber'],
+          ['Preise', '#preise'],
+        ]}
+        andere={{ href: '/herren', label: 'Für Ihn', text: 'Cornrows & Barrel Twists', foto: '/fotos/herren/karte.webp' }}
+      />
       <main>
         <PortalWorld version="b" />
         <Intro data={intro} />
