@@ -1,14 +1,14 @@
 // Contenido del cuerpo (textos e imágenes). Joana puede ajustar textos y precios.
 // Hay dos entradas (intro): una para la página de Damen y otra para la de Herren.
 export const intro = {
-  eyebrow: "Braidz'n Tips · Triesen",
+  eyebrow: "Braidz'n Tips · Vaduz",
   titel: 'Haare & Nägel,\nvon Hand gemacht.',
   text: 'Box Braids, Knotless und Zöpfe mit Farbe, dazu Nägel, die auffallen. Jeder Termin ist persönlich geplant – kein Fliessband, keine Vorlage, sondern dein Look.',
   marken: ['Braids', 'Knotless', 'Nail Art', 'Liechtenstein'],
 };
 
 export const introHerren = {
-  eyebrow: "Braidz'n Tips · Triesen",
+  eyebrow: "Braidz'n Tips · Vaduz",
   titel: 'Cornrows,\nsauber geflochten.',
   text: 'Cornrows, Barrel Twists und saubere Muster für Jungs und Männer. Jeder Termin ist persönlich geplant – vom einfachen Zopf bis zum ganzen Design.',
   marken: ['Cornrows', 'Barrel Twists', 'Kids', 'Liechtenstein'],
@@ -71,6 +71,6 @@ export const ueber = {
   foto: '/fotos/joana.webp',
   text: [
     'Hinter Braidz’n Tips steckt eine Person: ich, Joana. Braids und Nägel sind nicht einfach ein Job, sondern das, was ich liebe.',
-    'In meinem Studio in Triesen nehme ich mir Zeit für dich. Wir schauen zusammen, was zu dir passt – und am Ende gehst du mit einem Look raus, der sitzt.',
+    'In meinem Studio in Vaduz nehme ich mir Zeit für dich. Wir schauen zusammen, was zu dir passt – und am Ende gehst du mit einem Look raus, der sitzt.',
   ],
 };

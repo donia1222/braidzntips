@@ -110,12 +110,20 @@ export default function Menue({ items, andere }: { items: [string, string][]; an
             </a>
 
             <div style={paso(items.length + 1)} className={`rounded-[2rem] bg-creme/[0.06] p-6 ring-1 ring-creme/12 transition-all duration-700 ease-out md:p-7 ${entra}`}>
-              <p className="font-display text-3xl italic">Termin anfragen</p>
-              <p className="mt-1.5 text-sm text-creme/65">Schreib uns – Antwort meist am selben Tag.</p>
+              <p className="font-display text-3xl italic">Termin buchen</p>
+              <p className="mt-1.5 text-sm text-creme/65">Freie Zeit online wählen – oder schreib uns.</p>
               <div className="mt-5 flex flex-wrap gap-3">
-                <a href="#termin" onClick={zu} tabIndex={offen ? 0 : -1} className="btn btn-rose">
-                  Termin anfragen
-                </a>
+                <button
+                  type="button"
+                  tabIndex={offen ? 0 : -1}
+                  className="btn btn-rose"
+                  onClick={() => {
+                    zu();
+                    window.dispatchEvent(new Event('bt-buchen'));
+                  }}
+                >
+                  Online buchen
+                </button>
                 <a href="https://wa.me/41787001755" target="_blank" rel="noopener" tabIndex={offen ? 0 : -1} className="btn btn-glas">
                   WhatsApp
                 </a>
@@ -123,7 +131,7 @@ export default function Menue({ items, andere }: { items: [string, string][]; an
             </div>
 
             <p style={paso(items.length + 2)} className={`px-2 text-xs text-creme/50 transition-all duration-700 ease-out ${entra}`}>
-              Poskahalda 3 · 9495 Triesen ·{' '}
+              Floraweg 9 · 9490 Vaduz ·{' '}
               <a href="https://instagram.com/braidzntips" target="_blank" rel="noopener" tabIndex={offen ? 0 : -1} className="hover:text-rose">
                 @braidzntips
               </a>

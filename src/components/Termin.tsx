@@ -1,4 +1,5 @@
 import type { CSSProperties } from 'react';
+import BuchenKnopf from './BuchenKnopf';
 
 // "Termin": tres pasos unidos por una trenza de tres mechones que se trenza con el scroll y enciende cada paso al
 // llegar. Al lado, la tarjeta de contacto con horarios y precios.
@@ -16,7 +17,7 @@ const mechon = (j: number) => {
 const mechones = [0, 1, 2].map(mechon);
 
 const schritte = [
-  { titel: 'Schreib uns', text: 'Per WhatsApp oder Instagram, am besten mit einem Foto deines Wunschlooks.' },
+  { titel: 'Termin buchen', text: 'Online eine freie Zeit wählen – oder per WhatsApp schreiben, gern mit einem Foto deines Wunschlooks.' },
   { titel: 'Wir beraten dich', text: 'Länge, Form und Farbe: Wir planen alles gemeinsam, ehrlich und ohne Stress.' },
   { titel: 'Zurücklehnen & geniessen', text: 'Kaffee, Musik, Wohlfühlen. Du gehst mit einem Look, der bleibt.' },
 ];
@@ -80,10 +81,14 @@ export default function Termin({ preise }: { preise: [string, string][] }) {
 
         <aside className="md:sticky md:top-28 md:self-start" data-reveal>
           <div className="rounded-[2rem] bg-creme/[0.06] p-7 ring-1 ring-creme/12 md:p-9">
-            <p className="font-display text-3xl italic">Termin anfragen</p>
-            <p className="mt-2 text-sm text-creme/65">Antwort meist am selben Tag.</p>
+            <p className="font-display text-3xl italic">Termin buchen</p>
+            <p className="mt-2 text-sm text-creme/65">Freie Zeit wählen – sofort reserviert.</p>
             <div className="mt-6 grid gap-3">
-              <a href="https://wa.me/41787001755" target="_blank" rel="noopener" className="btn btn-rose justify-center" data-magnet>
+              <BuchenKnopf className="btn btn-rose justify-center">
+                <Icono d="M7 3v3M17 3v3M4 8h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z M9 14l2 2 4-4" />
+                Online buchen
+              </BuchenKnopf>
+              <a href="https://wa.me/41787001755" target="_blank" rel="noopener" className="btn btn-glas justify-center">
                 <Icono d="M3 21l1.7-4.6A8.5 8.5 0 1 1 8 19.6L3 21Z M9 9.5c0 3 2.5 5.5 5.5 5.5" />
                 WhatsApp schreiben
               </a>
@@ -122,8 +127,8 @@ export default function Termin({ preise }: { preise: [string, string][] }) {
 
             <div className="mt-6 border-t border-creme/12 pt-6">
               <p className="text-[11px] font-semibold tracking-[0.3em] text-rose uppercase">Standort</p>
-              <p className="mt-3 text-sm leading-relaxed text-creme/80">Poskahalda 3<br />9495 Triesen &middot; Liechtenstein</p>
-              <a href="https://www.google.com/maps/search/?api=1&query=Poskahalda+3+9495+Triesen" target="_blank" rel="noopener" className="mt-2 inline-block text-sm text-rose hover:text-creme">Auf der Karte ansehen &rarr;</a>
+              <p className="mt-3 text-sm leading-relaxed text-creme/80">Floraweg 9<br />9490 Vaduz &middot; Liechtenstein</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Floraweg+9+9490+Vaduz" target="_blank" rel="noopener" className="mt-2 inline-block text-sm text-rose hover:text-creme">Auf der Karte ansehen &rarr;</a>
             </div>
 
             <div className="mt-6 border-t border-creme/12 pt-6">

@@ -77,7 +77,7 @@ export default function Eingang() {
       </div>
 
       <footer className="relative mt-auto px-6 pt-12 pb-8 text-center text-xs text-kakao/55">
-        Poskahalda 3 · 9495 Triesen · Liechtenstein &nbsp;·&nbsp;{' '}
+        Floraweg 9 · 9490 Vaduz · Liechtenstein &nbsp;·&nbsp;{' '}
         <a href="https://instagram.com/braidzntips" target="_blank" rel="noopener" className="hover:text-rose">
           @braidzntips
         </a>

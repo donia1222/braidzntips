@@ -14,7 +14,7 @@ export default function Datenschutz() {
         <p>
           Joana Alcantara &middot; Braidz&apos;n Tips
           <br />
-          Poskahalda 3, 9495 Triesen, Liechtenstein
+          Floraweg 9, 9490 Vaduz, Liechtenstein
           <br />
           <a href="mailto:info@braidzntips.li">info@braidzntips.li</a> &middot;{' '}
           <a href="tel:+41787001755">+41 78 700 17 55</a>
@@ -33,17 +33,28 @@ export default function Datenschutz() {
       <section>
         <h2>Welche Daten wir verarbeiten</h2>
         <p>
-          Diese Website hat <strong>kein Kontaktformular</strong> und speichert selbst keine Eingaben. Wenn du uns
-          über WhatsApp, E-Mail, Telefon, Instagram oder Facebook kontaktierst, verarbeiten wir die dabei
-          übermittelten Angaben (z. B. Name, Telefonnummer, Nachricht) ausschliesslich, um deine Anfrage zu
+          Wenn du uns über WhatsApp, E-Mail, Telefon, Instagram oder Facebook kontaktierst, verarbeiten wir die
+          dabei übermittelten Angaben (z. B. Name, Telefonnummer, Nachricht) ausschliesslich, um deine Anfrage zu
           beantworten und einen Termin zu vereinbaren.
+        </p>
+      </section>
+
+      <section>
+        <h2>Online-Terminbuchung</h2>
+        <p>
+          Wenn du online einen Termin buchst, speichern wir die gewählte Leistung, Datum und Uhrzeit sowie deinen
+          Namen, deine Handynummer, deine E-Mail-Adresse und – falls angegeben – deine Notiz. Diese Angaben
+          brauchen wir, um den Termin zu reservieren, dir eine Bestätigung per E-Mail zu senden und dich bei
+          Bedarf zu kontaktieren. Die Daten liegen auf einem Server in der <strong>Schweiz</strong> (Hostpoint)
+          und werden nicht an Dritte weitergegeben. Sie werden spätestens 12 Monate nach dem Termin gelöscht.
         </p>
       </section>
 
       <section>
         <h2>Hosting und Server-Logs</h2>
         <p>
-          Diese Website wird bei <strong>Vercel</strong> gehostet. Beim Aufruf werden aus technischen Gründen Daten
+          Die Seiten dieser Website werden über <strong>Vercel</strong> ausgeliefert; die Terminbuchung läuft über
+          einen Server in der Schweiz (Hostpoint). Beim Aufruf werden aus technischen Gründen Daten
           wie IP-Adresse, Datum, Uhrzeit und Browsertyp in Server-Logs verarbeitet. Diese dienen dem sicheren
           Betrieb der Website und werden nicht zu deiner Identifizierung verwendet.
         </p>

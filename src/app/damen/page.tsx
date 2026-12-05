@@ -9,6 +9,7 @@ import Band from '../../components/Band';
 import UeberJoana from '../../components/UeberJoana';
 import Termin from '../../components/Termin';
 import Fuss from '../../components/Fuss';
+import Buchung from '../../components/Buchung';
 import Preise from '../../components/Preise';
 import { intro, damen } from '../../data/inhalt';
 import { preiseDamen, kurzDamen } from '../../data/preise';
@@ -41,6 +42,7 @@ export default function DamenSeite() {
         <Preise bloecke={preiseDamen} />
         <Termin preise={kurzDamen} />
       </main>
+      <Buchung seite="damen" />
       <Fuss
         nav={[
           ['Haare', '#damen'],

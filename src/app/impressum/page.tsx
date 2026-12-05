@@ -16,9 +16,9 @@ export default function Impressum() {
           <br />
           Inhaberin: Joana Alcantara
           <br />
-          Poskahalda 3
+          Floraweg 9
           <br />
-          9495 Triesen
+          9490 Vaduz
           <br />
           Fürstentum Liechtenstein
         </p>

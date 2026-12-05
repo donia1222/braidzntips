@@ -24,7 +24,7 @@ export default function Rechtstext({ titel, children }: { titel: string; childre
       <footer className="border-t border-kakao/10 bg-blush">
         <div className="mx-auto w-full max-w-3xl px-6 py-9 text-sm text-kakao/70">
           <p className="font-semibold text-kakao">Braidz&apos;n Tips &middot; Joana Alcantara</p>
-          <p className="mt-1">Poskahalda 3 &middot; 9495 Triesen &middot; Liechtenstein</p>
+          <p className="mt-1">Floraweg 9 &middot; 9490 Vaduz &middot; Liechtenstein</p>
           <p className="mt-1">
             <a href="tel:+41787001755" className="hover:text-rose">+41 78 700 17 55</a> &middot;{' '}
             <a href="mailto:info@braidzntips.li" className="hover:text-rose">info@braidzntips.li</a>

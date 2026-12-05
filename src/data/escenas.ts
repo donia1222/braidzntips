@@ -132,22 +132,23 @@ export const recorridos: Record<'a' | 'b' | 'h', Recorrido> = {
       },
     ],
   },
-  // Herren (medido sobre las imágenes reales el 03/12/2026).
+  // Herren (re-medido el 05/12/2026 sobre las imágenes nuevas: chico de piel clara, a petición de Joana).
   h: {
     escenas: [hSpiegel, hLook, hLinien],
     tramos: [
       // Por el cristal ovalado del espejo de mano: su reflejo se convierte en él mirando a cámara.
-      { portal: { x: 0.522, y: 0.31 }, llegada: { x: 0.53, y: 0.38 }, zoom: 5, forma: 'kreis', w: 0.215, h: 0.44 },
-      // Por una de las trenzas de la frente (almendra tumbada a lo largo de la trenza): dentro, el macro de las líneas.
+      { portal: { x: 0.522, y: 0.31 }, llegada: { x: 0.48, y: 0.32 }, zoom: 5, forma: 'kreis', w: 0.225, h: 0.46 },
+      // Por una de las trenzas de la frente (almendra tumbada a lo largo de la trenza, que sube ~6° hacia la derecha):
+      // dentro, el macro de las líneas (allí la trenza sube ~17°; giroLlegada la endereza).
       {
-        portal: { x: 0.39, y: 0.125 },
-        llegada: { x: 0.5, y: 0.33 },
+        portal: { x: 0.367, y: 0.115 },
+        llegada: { x: 0.5, y: 0.348 },
         zoom: 8,
         forma: 'mandel',
         w: 0.03,
         h: 0.12,
-        giro: 1.65,
-        giroLlegada: 0.2,
+        giro: 1.46,
+        giroLlegada: 0.19,
       },
     ],
   },
