@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/admin", "destination": "https://web.lweb.ch/braidzntips-termine/admin/", "permanent": false },
+    { "source": "/admin/", "destination": "https://web.lweb.ch/braidzntips-termine/admin/", "permanent": false }
+  ]
+}
