@@ -111,6 +111,17 @@ export default function Fuss({ nav }: { nav: [string, string][] }) {
             <a href="/impressum" className="hover:text-creme">Impressum</a>
             <a href="/datenschutz" className="hover:text-creme">Datenschutz</a>
             <span>© 2026 braidzntips.li · Website von Lweb</span>
+            {/* Entrada discreta al panel de Joana (13/12/2026): va directo al panel, sin pasar por /joana. */}
+            <a
+              href="https://web.lweb.ch/braidzntips-termine/admin/"
+              className="-m-2 inline-grid size-9 place-items-center rounded-full text-creme/45 hover:text-rose"
+              title="Anmelden"
+              aria-label="Anmelden (nur für Joana)"
+            >
+              <svg viewBox="0 0 24 24" className="size-4.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z M4.5 20.5c1.2-3.6 4.1-5.5 7.5-5.5s6.3 1.9 7.5 5.5" />
+              </svg>
+            </a>
           </p>
         </div>
       </div>
