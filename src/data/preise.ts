@@ -36,7 +36,7 @@ export const preiseHerren: Block[] = [
   {
     name: 'Haare Herren',
     gruppen: [
-      { titel: 'Cornrows', zeilen: [['4 Stk.', '100.–'], ['6 Stk.', '150.–'], ['+ 1 Stk.', '50.–']] },
+      { titel: 'Cornrows', zeilen: [['4 Stk.', '80.–'], ['6 Stk.', '100.–'], ['+ 1 Stk.', '10.–']] },
       { titel: 'Barrel Twists', zeilen: [['2 Stk.', '110.–'], ['4 Stk.', '170.–'], ['+ 1 Stk.', '80.–']] },
     ],
   },
@@ -53,7 +53,7 @@ export const kurzDamen: [string, string][] = [
 ];
 
 export const kurzHerren: [string, string][] = [
-  ['Cornrows', 'ab 100'],
+  ['Cornrows', 'ab 80'],
   ['Barrel Twists', 'ab 110'],
   ['Kids Cornrows', 'ab 40'],
 ];

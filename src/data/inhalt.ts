@@ -43,7 +43,7 @@ export const herren = {
     { src: '/fotos/herren/2.webp', alt: 'Feed-in Cornrows mit Farbe' },
     { src: '/fotos/herren/3.webp', alt: 'Cornrow-Muster, enge Linien' },
   ],
-  preis: 'Cornrows ab CHF 100',
+  preis: 'Cornrows ab CHF 80',
 };
 
 export const naegel = {
